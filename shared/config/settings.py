@@ -3,7 +3,8 @@ Application Settings and Configuration
 """
 
 import os
-from pydantic import BaseSettings, validator
+from pydantic_settings import BaseSettings
+from pydantic import validator
 from typing import Optional, List, Dict, Any
 from pathlib import Path
 
@@ -64,7 +65,7 @@ class Settings(BaseSettings):
     
     # Plugin System
     PLUGINS_DIR: str = "plugins"
-    ENABLED_PLUGINS: List[str] = ["statistics", "ml", "visualization"]
+    ENABLED_PLUGINS: str = "statistics,ml,visualization"
     
     # Performance
     MAX_WORKERS: int = 4
