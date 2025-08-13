@@ -1,0 +1,21 @@
+Date,Region,Product,Sales_Amount,Units_Sold,Customer_Age,Customer_Gender
+2023-01-15,North,Widget A,1250.50,25,34,M
+2023-01-16,South,Widget B,875.25,15,28,F
+2023-01-17,East,Widget A,1100.00,22,45,M
+2023-01-18,West,Widget C,950.75,18,31,F
+2023-01-19,North,Widget B,1425.00,30,39,M
+2023-01-20,South,Widget A,825.50,16,27,F
+2023-01-21,East,Widget C,1175.25,23,52,M
+2023-01-22,West,Widget A,1050.00,21,35,F
+2023-01-23,North,Widget C,1325.75,28,41,M
+2023-01-24,South,Widget B,775.00,14,29,F
+2023-01-25,East,Widget A,1225.50,24,48,M
+2023-01-26,West,Widget B,925.25,17,33,F
+2023-01-27,North,Widget A,1475.00,32,36,M
+2023-01-28,South,Widget C,850.75,16,26,F
+2023-01-29,East,Widget B,1150.00,22,44,M
+2023-01-30,West,Widget A,975.50,19,38,F
+2023-02-01,North,Widget C,1375.25,29,42,M
+2023-02-02,South,Widget A,800.00,15,30,F
+2023-02-03,East,Widget B,1200.75,25,46,M
+2023-02-04,West,Widget C,925.50,18,32,F
